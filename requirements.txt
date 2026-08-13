@@ -1,0 +1,11 @@
+numpy
+pandas
+datasets
+sentence-transformers
+scikit-learn
+rouge-score
+tqdm
+matplotlib
+summa
+networkx
+bert-score
